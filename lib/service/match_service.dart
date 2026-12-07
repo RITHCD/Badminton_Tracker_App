@@ -27,6 +27,7 @@ class MatchService {
       throw ArgumentError('Choose two different players.');
     }
     //create new match obj
+    //this sent the variables value to constructor
     final match = Match(
       playerA: playerA,
       playerB: playerB,
@@ -76,7 +77,7 @@ class MatchService {
         .where((match) => match.isFinished)
         .toList();
 
-    history.sort((a, b) => b.date.compareTo(a.date));
+
 
     return history;
   }
